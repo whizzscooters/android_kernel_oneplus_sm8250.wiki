@@ -11,7 +11,7 @@ Run the following commands to boot into the boot.img:
 To flash the boot.img, use these commands instead:
 ```
 .\adb.exe reboot-bootloader
-.\fastboot.exe flash <file name of boot.img>
+.\fastboot.exe flash boot <file name of boot.img>
 ```
 
 Take note: Flashing is irreversible. Only flash if you know you want to flash the device. Normally booting into boot.img is good enough and allows us to switch back to stock kernel should something go very very wrong.
